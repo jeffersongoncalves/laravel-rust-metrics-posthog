@@ -1,0 +1,22 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-metrics-posthog"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "PostHog web analytics via HogQL for Laravel for Rust, credentials stored in the database"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog"
+keywords = ["laravel", "posthog", "analytics", "hogql", "settings"]
+
+[lib]
+name = "laravel_rust_metrics_posthog"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+jeffersongoncalves-laravel-rust-settings = { version = "0.1.1", git = "https://github.com/jeffersongoncalves/laravel-rust-settings" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
