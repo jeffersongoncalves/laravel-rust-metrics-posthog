@@ -2,6 +2,10 @@
 
 # Laravel Rust Metrics PostHog
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-metrics-posthog?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-metrics-posthog/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-metrics-posthog?style=flat-square)](LICENSE.md)
+
 [PostHog](https://posthog.com) web analytics for [Laravel for Rust](https://laravel.com/rust), through HogQL: visitors, visits, pageviews, bounce rate, visit duration, daily timeseries, breakdowns by any event property and realtime visitors. Same shape as the other metrics crates. Only `$pageview` events count as traffic.
 
 The credentials are stored in the database with [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), in the same rows as the PHP package (group `metrics-posthog`, personal API key encrypted with your `APP_KEY`).
